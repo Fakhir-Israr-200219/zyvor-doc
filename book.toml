@@ -1,0 +1,13 @@
+[book]
+title = "Zyvor Documentation"
+description = "Schema-driven ORM for Rust — define once, generate everything"
+authors = ["Fakhir Israr"]
+language = "en"
+src = "docs/src"
+
+[output.html]
+default-theme = "rust"
+preferred-dark-theme = "ayu"
+git-repository-url = "https://github.com/Fakhir-Israr-200219/zyvor-doc"
+edit-url-template = "https://github.com/Fakhir-Israr-200219/zyvor-doc/edit/main/docs/{path}"
+site-url = "/zyvor-doc/"
