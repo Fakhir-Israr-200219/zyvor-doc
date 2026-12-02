@@ -56,3 +56,23 @@ See [Known Limitations](./reference/limitations.md) for the full list.
 - `Default` on `Update` structs
 - Typed error enum
 - `migrate status`
+
+
+## 0.1.1 — 2026-12-02
+
+Metadata and ergonomics patch. No breaking changes.
+
+### Fixed
+- Corrected `repository` URLs on crates.io (previous links pointed to a
+  non-existent GitHub account)
+- `zyvor validate` and `zyvor generate` now default to `.zyvor/schema.zyvor`
+  instead of the legacy `rust.schema`
+- `zyvor migrate` now writes to `.zyvor/migrations/` so `migrate --apply`
+  finds the generated file
+- Corrected the output path printed by `zyvor generate`
+
+### Added
+- `keywords`, `categories`, `homepage`, `documentation` metadata on both crates
+- `rust-version = "1.85"` (edition 2024 requirement made explicit)
+- LICENSE-MIT and LICENSE-APACHE files
+- Documentation book: https://fakhir-israr-200219.github.io/zyvor-doc/
